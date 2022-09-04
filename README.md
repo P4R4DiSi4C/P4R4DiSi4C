@@ -49,7 +49,7 @@ const paradisiac = {
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=p4r4disi4c&show_icons=true&locale=en" alt="p4r4disi4c" /></p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-17%20hrs%2038%20mins-blue)
+![Code Time](http://img.shields.io/badge/Code%20Time-0%20secs-blue)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue)
 
@@ -65,48 +65,6 @@ const paradisiac = {
  > 
 > 🔑 19 Private Repositories  
  > 
-**I'm a Night 🦉** 
-
-```text
-🌞 Morning    2 commits      █░░░░░░░░░░░░░░░░░░░░░░░░   4.26% 
-🌆 Daytime    16 commits     ████████░░░░░░░░░░░░░░░░░   34.04% 
-🌃 Evening    9 commits      ████░░░░░░░░░░░░░░░░░░░░░   19.15% 
-🌙 Night      20 commits     ██████████░░░░░░░░░░░░░░░   42.55%
-
-```
-📅 **I'm Most Productive on Wednesday** 
-
-```text
-Monday       2 commits      █░░░░░░░░░░░░░░░░░░░░░░░░   4.26% 
-Tuesday      5 commits      ██░░░░░░░░░░░░░░░░░░░░░░░   10.64% 
-Wednesday    19 commits     ██████████░░░░░░░░░░░░░░░   40.43% 
-Thursday     0 commits      ░░░░░░░░░░░░░░░░░░░░░░░░░   0.0% 
-Friday       2 commits      █░░░░░░░░░░░░░░░░░░░░░░░░   4.26% 
-Saturday     1 commits      ░░░░░░░░░░░░░░░░░░░░░░░░░   2.13% 
-Sunday       18 commits     █████████░░░░░░░░░░░░░░░░   38.3%
-
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-⌚︎ Time Zone: Europe/Zurich
-
-💬 Programming Languages: 
-No Activity Tracked This Week
-
-🔥 Editors: 
-No Activity Tracked This Week
-
-🐱‍💻 Projects: 
-No Activity Tracked This Week
-
-💻 Operating System: 
-No Activity Tracked This Week
-
-```
-
 **I Mostly Code in JavaScript** 
 
 ```text
@@ -124,5 +82,5 @@ HTML                     3 repos             ██░░░░░░░░░�
 ![Chart not found](https://raw.githubusercontent.com/P4R4DiSi4C/P4R4DiSi4C/main/charts/bar_graph.png) 
 
 
- Last Updated on 03/09/2022 18:41:25 UTC
+ Last Updated on 04/09/2022 18:41:12 UTC
 <!--END_SECTION:waka-->
