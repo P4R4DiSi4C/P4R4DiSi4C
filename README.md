@@ -68,22 +68,22 @@ const paradisiac = {
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning    2 commits      █░░░░░░░░░░░░░░░░░░░░░░░░   4.26% 
-🌆 Daytime    16 commits     ████████░░░░░░░░░░░░░░░░░   34.04% 
-🌃 Evening    9 commits      ████░░░░░░░░░░░░░░░░░░░░░   19.15% 
-🌙 Night      20 commits     ██████████░░░░░░░░░░░░░░░   42.55%
+🌞 Morning    2 commits      █░░░░░░░░░░░░░░░░░░░░░░░░   4.55% 
+🌆 Daytime    16 commits     █████████░░░░░░░░░░░░░░░░   36.36% 
+🌃 Evening    6 commits      ███░░░░░░░░░░░░░░░░░░░░░░   13.64% 
+🌙 Night      20 commits     ███████████░░░░░░░░░░░░░░   45.45%
 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday       2 commits      █░░░░░░░░░░░░░░░░░░░░░░░░   4.26% 
-Tuesday      5 commits      ██░░░░░░░░░░░░░░░░░░░░░░░   10.64% 
-Wednesday    19 commits     ██████████░░░░░░░░░░░░░░░   40.43% 
+Monday       1 commits      ░░░░░░░░░░░░░░░░░░░░░░░░░   2.27% 
+Tuesday      5 commits      ██░░░░░░░░░░░░░░░░░░░░░░░   11.36% 
+Wednesday    19 commits     ██████████░░░░░░░░░░░░░░░   43.18% 
 Thursday     0 commits      ░░░░░░░░░░░░░░░░░░░░░░░░░   0.0% 
-Friday       2 commits      █░░░░░░░░░░░░░░░░░░░░░░░░   4.26% 
-Saturday     1 commits      ░░░░░░░░░░░░░░░░░░░░░░░░░   2.13% 
-Sunday       18 commits     █████████░░░░░░░░░░░░░░░░   38.3%
+Friday       1 commits      ░░░░░░░░░░░░░░░░░░░░░░░░░   2.27% 
+Saturday     1 commits      ░░░░░░░░░░░░░░░░░░░░░░░░░   2.27% 
+Sunday       17 commits     █████████░░░░░░░░░░░░░░░░   38.64%
 
 ```
 
@@ -124,5 +124,5 @@ HTML                     3 repos             ██░░░░░░░░░�
 ![Chart not found](https://raw.githubusercontent.com/P4R4DiSi4C/P4R4DiSi4C/main/charts/bar_graph.png) 
 
 
- Last Updated on 13/09/2022 18:44:39 UTC
+ Last Updated on 15/09/2022 18:43:42 UTC
 <!--END_SECTION:waka-->
