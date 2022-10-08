@@ -94,18 +94,16 @@ Sunday       17 commits     █████████░░░░░░░░�
 ⌚︎ Time Zone: Europe/Zurich
 
 💬 Programming Languages: 
-Terraform                20 mins             ███████████████████████░░   94.9% 
-Other                    1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   5.1%
+No Activity Tracked This Week
 
 🔥 Editors: 
-VS Code                  21 mins             █████████████████████████   100.0%
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-raccl-lz                 20 mins             ███████████████████████░░   94.9% 
-Unknown Project          1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   5.1%
+No Activity Tracked This Week
 
 💻 Operating System: 
-Mac                      21 mins             █████████████████████████   100.0%
+No Activity Tracked This Week
 
 ```
 
@@ -126,5 +124,5 @@ HTML                     3 repos             ██░░░░░░░░░�
 ![Chart not found](https://raw.githubusercontent.com/P4R4DiSi4C/P4R4DiSi4C/main/charts/bar_graph.png) 
 
 
- Last Updated on 07/10/2022 18:46:00 UTC
+ Last Updated on 08/10/2022 18:43:56 UTC
 <!--END_SECTION:waka-->
