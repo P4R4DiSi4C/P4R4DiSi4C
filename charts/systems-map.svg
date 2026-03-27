@@ -1,65 +1,59 @@
 <svg width="1200" height="520" viewBox="0 0 1200 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Systems map</title>
-  <desc id="desc">A systems map connecting enterprise work, Elyze Solutions, ElyzeLabs, PolyX, Polybot, and Claree through governance, retrieval, and operator workflows.</desc>
+  <title id="title">Selected systems map</title>
+  <desc id="desc">Minimal systems map showing enterprise work at Syz Group, Elyze Solutions, and the lab systems ElyzeLabs, PolyX, Polybot, and Claree.</desc>
   <defs>
-    <linearGradient id="bg2" x1="76" y1="56" x2="1122" y2="470" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0E1D29"/>
-      <stop offset="1" stop-color="#102636"/>
+    <linearGradient id="bg" x1="90" y1="56" x2="1110" y2="466" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10202B"/>
+      <stop offset="1" stop-color="#132938"/>
     </linearGradient>
-    <linearGradient id="rail" x1="278" y1="258" x2="924" y2="258" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#6DB5FF"/>
-      <stop offset="0.45" stop-color="#EB8E4A"/>
-      <stop offset="1" stop-color="#67B7A8"/>
-    </linearGradient>
-    <pattern id="grid2" width="26" height="26" patternUnits="userSpaceOnUse">
-      <path d="M26 0H0V26" stroke="#1D3646" stroke-width="1"/>
-    </pattern>
+    <filter id="shadow" x="44" y="22" width="1112" height="500" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="18"/>
+      <feGaussianBlur stdDeviation="22"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.0352941 0 0 0 0 0.054902 0 0 0 0 0.0745098 0 0 0 0.34 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
   </defs>
 
-  <rect x="76" y="56" width="1048" height="408" rx="34" fill="url(#bg2)"/>
-  <rect x="77" y="57" width="1046" height="406" rx="33" stroke="#24465A" stroke-width="2"/>
-  <rect x="76" y="56" width="1048" height="408" rx="34" fill="url(#grid2)" fill-opacity="0.44"/>
+  <g filter="url(#shadow)">
+    <rect x="90" y="56" width="1020" height="408" rx="30" fill="url(#bg)"/>
+    <rect x="91" y="57" width="1018" height="406" rx="29" stroke="#224255" stroke-width="2"/>
+  </g>
 
-  <text x="116" y="112" fill="#F0E4D5" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="14" letter-spacing="2.1">SYSTEMS IN MOTION</text>
-  <text x="116" y="156" fill="#F8F2EA" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700">Enterprise rails, company layer, lab systems</text>
+  <text x="134" y="116" fill="#F0E4D5" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="14" letter-spacing="2">SELECTED SYSTEMS</text>
+  <text x="134" y="166" fill="#F7F2EA" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700">Selected systems</text>
+  <text x="134" y="212" fill="#F7F2EA" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700">across current work.</text>
+  <text x="134" y="258" fill="#B7CAD4" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="18">Enterprise delivery, company work, and lab systems.</text>
 
-  <path d="M278 258H924" stroke="url(#rail)" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="278" cy="258" r="7" fill="#6DB5FF"/>
-  <circle cx="602" cy="258" r="7" fill="#EB8E4A"/>
-  <circle cx="924" cy="258" r="7" fill="#67B7A8"/>
+  <rect x="548" y="116" width="220" height="88" rx="22" fill="#173544"/>
+  <text x="572" y="146" fill="#B8CFDA" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="13" letter-spacing="1.2">ENTERPRISE</text>
+  <text x="572" y="174" fill="#F7F2EA" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700">Syz Group</text>
+  <text x="572" y="198" fill="#B8CFDA" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="16">Foundry, Copilot Studio</text>
 
-  <rect x="116" y="210" width="194" height="112" rx="22" fill="#173544"/>
-  <text x="142" y="242" fill="#F8F2EA" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700">Enterprise</text>
-  <text x="142" y="272" fill="#B6CAD4" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="17">Syz Group</text>
-  <text x="142" y="296" fill="#B6CAD4" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="17">AI governance, landing zones,</text>
-  <text x="142" y="320" fill="#B6CAD4" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="17">delivery, hardening, observability</text>
+  <rect x="798" y="116" width="220" height="88" rx="22" fill="#39251E"/>
+  <text x="822" y="146" fill="#F0D0BB" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="13" letter-spacing="1.2">COMPANY</text>
+  <text x="822" y="174" fill="#FFF5EC" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700">Elyze Solutions</text>
+  <text x="822" y="198" fill="#F0D0BB" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="16">AI, infra, DevOps</text>
 
-  <rect x="376" y="182" width="244" height="152" rx="24" fill="#39241D"/>
-  <rect x="377" y="183" width="242" height="150" rx="23" stroke="#9D5B3C" stroke-width="2"/>
-  <text x="406" y="218" fill="#FFD7BA" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="13" letter-spacing="2">COMPANY LAYER</text>
-  <text x="406" y="252" fill="#FFF5EC" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700">Elyze Solutions</text>
-  <text x="406" y="280" fill="#F2D7C7" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="17">Swiss AI x Infra x DevOps</text>
-  <text x="406" y="307" fill="#F2D7C7" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="17">Build, recovery, industrialization,</text>
-  <text x="406" y="331" fill="#F2D7C7" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="17">custom software delivery</text>
+  <rect x="548" y="228" width="220" height="88" rx="22" fill="#1C3A34"/>
+  <text x="572" y="258" fill="#C2DDD7" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="13" letter-spacing="1.2">LAB</text>
+  <text x="572" y="286" fill="#F7F2EA" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700">ElyzeLabs</text>
+  <text x="572" y="310" fill="#C2DDD7" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="16">control plane, runtimes</text>
 
-  <rect x="686" y="126" width="178" height="86" rx="20" fill="#1B3A34"/>
-  <text x="712" y="160" fill="#F6F0E7" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700">ElyzeLabs</text>
-  <text x="712" y="186" fill="#C6DDD8" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="16">control plane / runtimes / memory</text>
+  <rect x="798" y="228" width="220" height="88" rx="22" fill="#533226"/>
+  <text x="822" y="258" fill="#F4D8C9" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="13" letter-spacing="1.2">LAB</text>
+  <text x="822" y="286" fill="#FFF3EA" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700">PolyX</text>
+  <text x="822" y="310" fill="#F4D8C9" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="16">research, trends, reports</text>
 
-  <rect x="686" y="230" width="178" height="86" rx="20" fill="#3D241D"/>
-  <text x="712" y="264" fill="#FFF1E8" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700">PolyX</text>
-  <text x="712" y="290" fill="#F2D4C5" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="16">research / trends / signal reports</text>
+  <rect x="548" y="340" width="220" height="88" rx="22" fill="#44385F"/>
+  <text x="572" y="370" fill="#DDD4F1" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="13" letter-spacing="1.2">LAB</text>
+  <text x="572" y="398" fill="#F4EEFF" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700">Polybot</text>
+  <text x="572" y="422" fill="#DDD4F1" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="16">execution, orchestration</text>
 
-  <rect x="686" y="334" width="178" height="86" rx="20" fill="#342B4F"/>
-  <text x="712" y="368" fill="#F4EEFF" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700">Polybot</text>
-  <text x="712" y="394" fill="#D7CEF0" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="16">execution / orchestration / ops</text>
-
-  <rect x="908" y="230" width="176" height="86" rx="20" fill="#474125"/>
-  <text x="934" y="264" fill="#FFF7E8" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700">Claree</text>
-  <text x="934" y="290" fill="#E7DAB0" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="16">ocr / retrieval / reranking</text>
-
-  <path d="M620 258H686" stroke="#EB8E4A" stroke-width="3" stroke-linecap="round"/>
-  <path d="M620 226H686" stroke="#D46E43" stroke-opacity="0.8" stroke-width="2" stroke-linecap="round"/>
-  <path d="M620 290H686" stroke="#D46E43" stroke-opacity="0.8" stroke-width="2" stroke-linecap="round"/>
-  <path d="M864 273H908" stroke="#67B7A8" stroke-width="3" stroke-linecap="round"/>
+  <rect x="798" y="340" width="220" height="88" rx="22" fill="#60572F"/>
+  <text x="822" y="370" fill="#E9DEB9" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="13" letter-spacing="1.2">LAB</text>
+  <text x="822" y="398" fill="#FFF7E8" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700">Claree</text>
+  <text x="822" y="422" fill="#E9DEB9" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="16">OCR, retrieval, reranking</text>
 </svg>
