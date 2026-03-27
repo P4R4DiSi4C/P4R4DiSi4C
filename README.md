@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./charts/profile-hero.svg" alt="Minimal dark profile banner for David Carvalho showing work at Syz Group, Elyze Solutions, and current AI systems." width="100%" />
+  <img src="./charts/profile-hero.svg" alt="Minimal founder-led profile banner for David Carvalho and Elyze Solutions." width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://carvalh0.xyz">carvalh0.xyz</a>
-  ·
   <a href="https://elyzesolutions.ch/">elyzesolutions.ch</a>
+  ·
+  <a href="https://carvalh0.xyz">carvalh0.xyz</a>
   ·
   <a href="mailto:david@carvalh0.xyz">david@carvalh0.xyz</a>
   ·
@@ -13,22 +13,18 @@
 </p>
 
 <p align="center">
-  <code>cloud engineer @ syz group</code>
   <code>ceo @ elyze solutions sarl</code>
+  <code>cloud engineer @ syz group</code>
   <code>switzerland</code>
 </p>
 
-I build infrastructure that stays readable when systems get noisy. My current work spans Azure AI Foundry and Copilot Studio delivery at Syz Group, Elyze Solutions Sarl, and a small lab of operator-grade AI systems built around retrieval, orchestration, and research workflows.
+I run Elyze Solutions Sarl, a Swiss AI, infrastructure, and DevOps company. Alongside that, I work at Syz Group on Azure AI Foundry and Copilot Studio delivery, and I build a small lab of operator-grade systems around retrieval, orchestration, and research workflows.
 
 ## Current
 
+- `Elyze Solutions Sarl`: AI, infrastructure, DevOps, and custom software delivery
 - `Syz Group`: Azure AI Foundry, Copilot Studio, governance, APIM, AI gateway, landing zones
-- `Elyze Solutions Sarl`: Swiss AI, infrastructure, DevOps, and custom software delivery
 - `Lab`: ElyzeLabs, PolyX, Polybot, Claree
-
-<p align="center">
-  <img src="./charts/systems-map.svg" alt="Minimal systems map showing Syz Group, Elyze Solutions, ElyzeLabs, PolyX, Polybot, and Claree." width="100%" />
-</p>
 
 ## Selected systems
 
