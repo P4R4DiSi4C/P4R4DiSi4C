@@ -49,6 +49,6 @@ I run Elyze Solutions Sarl, a Swiss AI, infrastructure, and DevOps company. Alon
 - Previous roles: Nagravision, Pictet
 - Core stack: Azure, AWS, GCP, Terraform, ArgoCD, Helm, Docker, Python, observability
 - Working style: secure defaults, explicit behavior, maintainable automation, readable operator surfaces
-- Languages: Portuguese, French, English, German
+- Languages: Portuguese, French, English
 
 </details>
