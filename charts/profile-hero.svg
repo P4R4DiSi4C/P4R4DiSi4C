@@ -42,15 +42,15 @@
   <text x="136" y="292" fill="#B8CAD4" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="21">CEO, Elyze Solutions Sarl.</text>
   <text x="136" y="322" fill="#B8CAD4" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="21">Cloud Engineer at Syz Group.</text>
 
-  <rect x="756" y="92" width="244" height="180" rx="24" fill="#143041"/>
-  <rect x="757" y="93" width="242" height="178" rx="23" stroke="#2A4C60" stroke-width="2"/>
+  <rect x="756" y="92" width="280" height="180" rx="24" fill="#143041"/>
+  <rect x="757" y="93" width="278" height="178" rx="23" stroke="#2A4C60" stroke-width="2"/>
   <text x="786" y="136" fill="#F2D4BF" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="13" letter-spacing="2">CURRENT</text>
 
   <text x="786" y="176" fill="#C3D5DE" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="14" letter-spacing="1.2">COMPANY</text>
-  <text x="786" y="206" fill="#F7F2EA" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700">Elyze Solutions</text>
+  <text x="786" y="204" fill="#F7F2EA" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700">Elyze Solutions</text>
 
   <text x="786" y="240" fill="#C3D5DE" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="14" letter-spacing="1.2">WORK + LAB</text>
-  <text x="786" y="270" fill="#F7F2EA" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700">Syz Group + lab</text>
+  <text x="786" y="268" fill="#F7F2EA" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700">Syz Group + lab</text>
 
   <rect x="136" y="360" width="168" height="30" rx="15" fill="#183647"/>
   <rect x="316" y="360" width="142" height="30" rx="15" fill="#183647"/>
