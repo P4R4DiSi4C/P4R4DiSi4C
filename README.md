@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="https://raw.githubusercontent.com/ElyzeSolutions/.github/main/profile/assets/elyze-logo.png" alt="Elyze Solutions" width="340" />
+</p>
+
+<p align="center">
   <img src="./charts/profile-hero.svg" alt="Minimal founder-led profile banner for David Carvalho and Elyze Solutions." width="100%" />
 </p>
 
@@ -7,18 +11,18 @@
   ·
   <a href="https://carvalh0.xyz">carvalh0.xyz</a>
   ·
-  <a href="mailto:david@carvalh0.xyz">david@carvalh0.xyz</a>
+  <a href="mailto:contact@elyzesolutions.ch">contact@elyzesolutions.ch</a>
   ·
   <a href="https://linkedin.com/in/david-carvalho-ch">linkedin</a>
 </p>
 
 <p align="center">
-  <code>ceo @ elyze solutions sarl</code>
+  <code>founder @ elyze solutions sarl</code>
   <code>cloud engineer @ syz group</code>
   <code>switzerland</code>
 </p>
 
-I run Elyze Solutions Sarl, a Swiss AI, infrastructure, and DevOps company. Alongside that, I work at Syz Group on Azure AI Foundry and Copilot Studio delivery, and I build a small lab of operator-grade systems around retrieval, orchestration, and research workflows.
+I run Elyze Solutions Sarl, a Swiss company focused on AI integration, infrastructure, DevOps, and custom software systems. Alongside that, I work at Syz Group on Azure AI Foundry and Copilot Studio delivery, and I build operator-grade systems around retrieval, orchestration, and research workflows.
 
 ## Current
 
