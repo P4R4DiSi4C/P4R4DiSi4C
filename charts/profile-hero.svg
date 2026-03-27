@@ -1,0 +1,86 @@
+<svg width="1200" height="620" viewBox="0 0 1200 620" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">David Carvalho profile hero</title>
+  <desc id="desc">Dark operator-style profile banner for David Carvalho showing enterprise work at Syz Group, Elyze Solutions leadership, and active AI systems in the lab.</desc>
+  <defs>
+    <linearGradient id="bg" x1="86" y1="42" x2="1111" y2="578" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F1E2A"/>
+      <stop offset="1" stop-color="#122836"/>
+    </linearGradient>
+    <radialGradient id="orbA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(264 134) rotate(35.67) scale(284 187)">
+      <stop stop-color="#EB8E4A" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#EB8E4A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(944 106) rotate(149.607) scale(234 178)">
+      <stop stop-color="#67B7A8" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#67B7A8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="734" y1="112" x2="1086" y2="438" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EB8E4A"/>
+      <stop offset="1" stop-color="#D35F3A"/>
+    </linearGradient>
+    <filter id="shadow" x="46" y="22" width="1108" height="556" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="18"/>
+      <feGaussianBlur stdDeviation="20"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.0313725 0 0 0 0 0.0509804 0 0 0 0 0.0705882 0 0 0 0.32 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" stroke="#1E3646" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <rect x="86" y="42" width="1028" height="476" rx="34" fill="url(#bg)"/>
+    <rect x="87" y="43" width="1026" height="474" rx="33" stroke="#214054" stroke-width="2"/>
+  </g>
+
+  <rect x="86" y="42" width="1028" height="476" rx="34" fill="url(#grid)" fill-opacity="0.48"/>
+  <ellipse cx="264" cy="134" rx="250" ry="154" fill="url(#orbA)"/>
+  <ellipse cx="944" cy="106" rx="208" ry="146" fill="url(#orbB)"/>
+
+  <rect x="126" y="86" width="162" height="32" rx="16" fill="#183444"/>
+  <text x="207" y="107" text-anchor="middle" fill="#E7F0F5" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="13" letter-spacing="1.8">DAVID CARVALHO</text>
+
+  <text x="126" y="182" fill="#F6F2EA" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="700">Building readable</text>
+  <text x="126" y="252" fill="#F6F2EA" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="700">infrastructure for</text>
+  <text x="126" y="322" fill="#F6F2EA" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="700">AI-heavy systems.</text>
+
+  <text x="126" y="374" fill="#AFC3CF" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="22">Azure AI Foundry and Copilot Studio work at Syz Group. Elyze Solutions on the company surface.</text>
+  <text x="126" y="404" fill="#AFC3CF" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="22">Operator-grade tooling, OCR, retrieval, and runtime systems in the lab.</text>
+
+  <rect x="126" y="438" width="164" height="30" rx="15" fill="#173240"/>
+  <rect x="302" y="438" width="174" height="30" rx="15" fill="#173240"/>
+  <rect x="488" y="438" width="196" height="30" rx="15" fill="#173240"/>
+  <text x="208" y="458" text-anchor="middle" fill="#D8E7EE" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="14">azure / aws / gcp</text>
+  <text x="389" y="458" text-anchor="middle" fill="#D8E7EE" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="14">terraform / delivery</text>
+  <text x="586" y="458" text-anchor="middle" fill="#D8E7EE" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="14">ocr / rag / agent runtimes</text>
+
+  <rect x="726" y="96" width="328" height="346" rx="28" fill="#122A37"/>
+  <rect x="727" y="97" width="326" height="344" rx="27" stroke="#25465A" stroke-width="2"/>
+  <path d="M760 128C850 92 944 92 1032 130" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M760 156C860 135 950 142 1038 176" stroke="#67B7A8" stroke-opacity="0.6" stroke-width="2.5" stroke-linecap="round"/>
+
+  <text x="760" y="126" fill="#F8CBAA" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="13" letter-spacing="2.2">ACTIVE SIGNALS</text>
+
+  <rect x="760" y="170" width="260" height="68" rx="18" fill="#183443"/>
+  <rect x="760" y="252" width="260" height="68" rx="18" fill="#1D302A"/>
+  <rect x="760" y="334" width="260" height="68" rx="18" fill="#33241F"/>
+
+  <circle cx="788" cy="204" r="8" fill="#82B7FF"/>
+  <circle cx="788" cy="286" r="8" fill="#67B7A8"/>
+  <circle cx="788" cy="368" r="8" fill="#EB8E4A"/>
+
+  <text x="810" y="196" fill="#F3F7FA" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="14" letter-spacing="1.1">ENTERPRISE</text>
+  <text x="810" y="220" fill="#F7F1E8" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700">Syz Group</text>
+  <text x="810" y="301" fill="#F3F7FA" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="14" letter-spacing="1.1">COMPANY</text>
+  <text x="810" y="325" fill="#F7F1E8" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700">Elyze Solutions Sàrl</text>
+  <text x="810" y="383" fill="#F3F7FA" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="14" letter-spacing="1.1">LAB</text>
+  <text x="810" y="407" fill="#F7F1E8" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700">ElyzeLabs / PolyX / Polybot / Claree</text>
+
+  <text x="760" y="470" fill="#8FB1BF" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="16">carvalh0.xyz</text>
+  <text x="936" y="470" fill="#8FB1BF" font-family="'Avenir Next', 'Segoe UI', sans-serif" font-size="16">david@carvalh0.xyz</text>
+  <circle cx="913" cy="465" r="3" fill="#8FB1BF"/>
+</svg>
