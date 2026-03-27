@@ -33,7 +33,7 @@ I run Elyze Solutions Sarl, a Swiss AI, infrastructure, and DevOps company. Alon
 | `Elyze Solutions` | Swiss AI, infrastructure, DevOps, and custom software company | [Site](https://elyzesolutions.ch/) |
 | `ElyzeLabs` | Local-first AI control plane for queueing, memory, governance, runtime routing, and operator workflows | [Case study](https://carvalh0.xyz/projects/elyzelabs) · [Repo](https://github.com/ElyzeSolutions/ElyzeLabs) |
 | `PolyX` | Terminal-first X intelligence for search, watch, sentiment, trends, and research reports | [Case study](https://carvalh0.xyz/projects/polyx) · [Repo](https://github.com/ElyzeSolutions/PolyX) |
-| `Polybot` | Polymarket and MT5 runtime with orchestration, operator controls, and execution support | [Case study](https://carvalh0.xyz/projects/polybot) · [Repo](https://github.com/ElyzeSolutions/Polybot) |
+| `Polybot` | Polymarket and MT5 runtime with orchestration, operator controls, and execution support | [Case study](https://carvalh0.xyz/projects/polybot) |
 | `Claree` | Private SaaS for Swiss insurance audit with OCR, retrieval, reranking, and agent-assisted analysis | `Private SaaS` |
 
 ## Writing
